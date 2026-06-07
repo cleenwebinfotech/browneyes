@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse our professional massage services - Swedish, Deep Tissue, Hot Stone, Nuru Massage and more in Lagos, Nigeria." />
+    <title>Our Services - Browneyes Mobile Massage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: { 50: '#fdf8f6', 100: '#f2e8e5', 200: '#eaddd7', 300: '#e0cec7', 400: '#d2bab0', 500: '#bfa094', 600: '#a18072', 700: '#977669', 800: '#846358', 900: '#43302b' },
+              accent: { 50: '#fef6f4', 100: '#feeae5', 200: '#fddcd3', 300: '#fbc7b9', 400: '#f8a894', 500: '#f4846a', 600: '#e66c52', 700: '#d1543c', 800: '#ad4532', 900: '#8a3829' }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="min-h-screen bg-white">
+      <header class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+          <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center space-x-3 hover:opacity-90 transition-opacity">
+              <div class="bg-gradient-to-br from-primary-700 to-accent-600 rounded-full p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <div class="text-left">
+                <div class="text-2xl font-bold text-primary-800">Browneyes</div>
+                <div class="text-xs text-accent-600 -mt-1">Mobile Massage</div>
+              </div>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+              <a href="index.html" class="text-sm font-medium text-gray-700 hover:text-accent-600">Home</a>
+              <a href="about.html" class="text-sm font-medium text-gray-700 hover:text-accent-600">About Us</a>
+              <a href="services.html" class="text-sm font-medium text-accent-700 border-b-2 border-accent-700">Services</a>
+              <a href="testimonials.html" class="text-sm font-medium text-gray-700 hover:text-accent-600">Testimonials</a>
+              <a href="contact.html" class="text-sm font-medium text-gray-700 hover:text-accent-600">Contact</a>
+              <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-6 py-2.5 rounded-full font-medium hover:shadow-lg">Book Now</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-accent-600">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+          </div>
+          <div id="mobile-menu" class="hidden md:hidden pb-4">
+            <nav class="flex flex-col space-y-3">
+              <a href="index.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Home</a>
+              <a href="about.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">About Us</a>
+              <a href="services.html" class="text-left px-4 py-2 rounded bg-primary-100 text-accent-700 font-medium">Services</a>
+              <a href="testimonials.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Testimonials</a>
+              <a href="contact.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Contact</a>
+              <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-4 py-2.5 rounded-full font-medium">Book Now</a>
+            </nav>
+          </div>
+        </div>
+        <div class="bg-gradient-to-r from-primary-800 to-accent-700 text-white py-2">
+          <div class="container mx-auto px-4 flex items-center justify-center space-x-6 text-sm">
+            <a href="https://wa.me/2349160385456" target="_blank" class="flex items-center space-x-2 hover:text-primary-200">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>WhatsApp: +234 916 038 5456</span>
+            </a>
+            <span class="hidden sm:inline">|</span>
+            <span class="hidden sm:inline">24/7 Available</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="pt-32 pb-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+          <div class="text-center mb-16">
+            <h1 class="text-5xl md:text-6xl font-bold text-primary-900 mb-6">Our Services</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">Choose from our comprehensive menu of professional massage and spa treatments. All services delivered to your preferred location with complete setup included.</p>
+          </div>
+
+          <div class="bg-gradient-to-r from-primary-800 to-accent-700 text-white rounded-2xl p-8 mb-16 text-center">
+            <h2 class="text-3xl font-bold mb-4">Best Deals - Special Pricing</h2>
+            <p class="text-lg">Experience luxury wellness at exceptional value</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/relaxation massage.jpg" alt="Swedish Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N50,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Swedish Massage</h3>
+                <p class="text-gray-600 mb-4">Classic relaxation massage with flowing strokes to ease tension and improve circulation.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N50,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N65,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1 ring-2 ring-accent-500">
+              <div class="bg-accent-600 text-white text-center py-2 font-semibold text-sm">POPULAR CHOICE</div>
+              <div class="relative h-48 overflow-hidden">
+                <img src="/deep tissue.jpg" alt="Deep Tissue Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N55,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Deep Tissue Massage</h3>
+                <p class="text-gray-600 mb-4">Intense pressure targeting deep muscle layers to release chronic tension and knots.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N55,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N65,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1 ring-2 ring-accent-500">
+              <div class="bg-accent-600 text-white text-center py-2 font-semibold text-sm">POPULAR CHOICE</div>
+              <div class="relative h-48 overflow-hidden">
+                <img src="/Aromatic.jpg" alt="Hot Stone Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N60,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Hot Stone Massage</h3>
+                <p class="text-gray-600 mb-4">Heated stones placed on key points to melt away tension and promote deep relaxation.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N60,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N75,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/relaxation massage.jpg" alt="Nuru Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N80,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Nuru Massage</h3>
+                <p class="text-gray-600 mb-4">Sensual body-to-body massage using special gel for ultimate relaxation experience.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N80,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N100,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/deep tissue.jpg" alt="Erotic Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N65,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Erotic Massage</h3>
+                <p class="text-gray-600 mb-4">Intimate massage focusing on sensual energy and complete body awareness.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N65,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N80,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/Aromatic.jpg" alt="Soapy Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N80,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Sports Massage</h3>
+                <p class="text-gray-600 mb-4">Specialized treatment for athletes to enhance performance and speed recovery.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N55,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N70,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1 ring-2 ring-accent-500">
+              <div class="bg-accent-600 text-white text-center py-2 font-semibold text-sm">POPULAR CHOICE</div>
+              <div class="relative h-48 overflow-hidden">
+                <img src="/fourhands.jpg" alt="Couple Deep Tissue" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N85,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Couple Deep Tissue</h3>
+                <p class="text-gray-600 mb-4">Side-by-side deep tissue massage for couples seeking shared relaxation experience.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N85,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N100,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/fourhands.jpg" alt="Couple Nuru Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N150,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Couple Nuru Massage</h3>
+                <p class="text-gray-600 mb-4">Premium couples nuru experience for ultimate bonding and relaxation together.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">60 Mins: N150,000</p>
+                  <p class="text-sm text-gray-700 font-medium">90 Mins: N170,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all hover:-translate-y-1">
+              <div class="relative h-48 overflow-hidden">
+                <img src="/relaxation massage.jpg" alt="Head Massage" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 right-4 bg-white/95 rounded-lg px-3 py-2">
+                  <p class="text-xs text-gray-600">Starting from</p>
+                  <p class="text-xl font-bold text-accent-600">N40,000</p>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-2xl font-bold text-primary-900 mb-3">Head Massage</h3>
+                <p class="text-gray-600 mb-4">Focused scalp and head treatment to relieve tension headaches and promote mental clarity.</p>
+                <div class="border-t pt-4 space-y-2">
+                  <p class="text-sm text-gray-700 font-medium">Session: N40,000</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="book.html" class="block w-full bg-gradient-to-r from-primary-700 to-accent-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all text-center">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gradient-to-br from-primary-800 to-accent-700 text-white rounded-3xl p-12 mb-20">
+            <div class="max-w-4xl mx-auto text-center">
+              <h2 class="text-4xl font-bold mb-6">What's Included</h2>
+              <div class="grid md:grid-cols-3 gap-8 text-left">
+                <div>
+                  <h3 class="font-semibold text-xl mb-3">Professional Setup</h3>
+                  <p>Premium massage table, fresh linens, and ambient music to create the perfect spa atmosphere.</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-xl mb-3">Quality Products</h3>
+                  <p>High-grade massage oils, lotions, and aromatherapy essentials for your treatment.</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold text-xl mb-3">Expert Therapists</h3>
+                  <p>Licensed, experienced professionals who prioritize your comfort and therapeutic goals.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl p-12 shadow-xl">
+            <div class="max-w-3xl mx-auto text-center">
+              <h2 class="text-3xl font-bold text-primary-900 mb-6">Available Anywhere, Anytime</h2>
+              <p class="text-lg text-gray-600 mb-8 leading-relaxed">We bring the full spa experience to your home, office, or hotel room. Our mobile setup maintains the ambiance and professionalism of a luxury day spa.</p>
+              <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all">Book Your Session</a>
+                <a href="contact.html" class="bg-gray-100 text-gray-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-200 transition-all">Ask a Question</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="bg-primary-900 text-white">
+        <div class="container mx-auto px-4 py-12">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div><h3 class="text-xl font-bold text-accent-400 mb-4">Browneyes Mobile Massage</h3><p class="text-gray-300">Professional mobile massage and spa services delivered to your home, office, or hotel.</p></div>
+            <div><h4 class="text-lg font-semibold mb-4">Opening Hours</h4><p class="text-gray-300">Mon - Fri: 7am - 10pm<br>Saturday: 9am - 10pm<br>Sunday: 9am - 10pm</p></div>
+            <div><h4 class="text-lg font-semibold mb-4">Contact Us</h4><a href="mailto:browneyeshomeservicemassage@gmail.com" class="block text-gray-300 hover:text-accent-400 mb-2">browneyeshomeservicemassage@gmail.com</a><a href="https://wa.me/2349160385456" target="_blank" class="text-gray-300 hover:text-accent-400">WhatsApp: +234 916 038 5456</a></div>
+          </div>
+          <div class="border-t border-primary-800 mt-8 pt-8 text-center text-gray-400 text-sm">2024 Browneyes Mobile Massage. All rights reserved.</div>
+        </div>
+      </footer>
+    </div>
+    <script>const mobileMenuBtn=document.getElementById('mobile-menu-btn');const mobileMenu=document.getElementById('mobile-menu');if(mobileMenuBtn&&mobileMenu){mobileMenuBtn.addEventListener('click',()=>mobileMenu.classList.toggle('hidden'));}</script>
+  </body>
+</html>

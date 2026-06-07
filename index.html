@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browneyes Mobile Massage - Professional massage therapy services delivered to your home, office, or hotel. Experience relaxation and wellness with expert therapists in Lagos, Nigeria." />
+    <meta name="keywords" content="home massage service, mobile spa, massage therapy, deep tissue massage, Swedish massage, nuru massage, hot stone massage, Lagos massage, Nigeria spa services" />
+    <meta name="author" content="Browneyes Mobile Massage" />
+    <meta property="og:title" content="Browneyes Mobile Massage - Professional Mobile Spa Services" />
+    <meta property="og:description" content="Experience luxury massage therapy in the comfort of your home. Book professional massage services delivered to you in Lagos, Nigeria." />
+    <meta property="og:type" content="website" />
+    <title>Browneyes Mobile Massage - Professional Mobile Spa Services in Lagos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://js.paystack.co/v1/transactions.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: { 50: '#fdf8f6', 100: '#f2e8e5', 200: '#eaddd7', 300: '#e0cec7', 400: '#d2bab0', 500: '#bfa094', 600: '#a18072', 700: '#977669', 800: '#846358', 900: '#43302b' },
+              accent: { 50: '#fef6f4', 100: '#feeae5', 200: '#fddcd3', 300: '#fbc7b9', 400: '#f8a894', 500: '#f4846a', 600: '#e66c52', 700: '#d1543c', 800: '#ad4532', 900: '#8a3829' }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root" class="min-h-screen bg-white">
+      <header class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+          <div class="flex items-center justify-between h-20">
+            <a href="index.html" class="flex items-center space-x-3 hover:opacity-90 transition-opacity">
+              <div class="bg-gradient-to-br from-primary-700 to-accent-600 rounded-full p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <div class="text-left">
+                <div class="text-2xl font-bold text-primary-800">Browneyes</div>
+                <div class="text-xs text-accent-600 -mt-1">Mobile Massage</div>
+              </div>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+              <a href="index.html" class="text-sm font-medium text-accent-700 border-b-2 border-accent-700">Home</a>
+              <a href="about.html" class="text-sm font-medium text-gray-700 hover:text-accent-600 transition-colors">About Us</a>
+              <a href="services.html" class="text-sm font-medium text-gray-700 hover:text-accent-600 transition-colors">Services</a>
+              <a href="testimonials.html" class="text-sm font-medium text-gray-700 hover:text-accent-600 transition-colors">Testimonials</a>
+              <a href="contact.html" class="text-sm font-medium text-gray-700 hover:text-accent-600 transition-colors">Contact</a>
+              <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-6 py-2.5 rounded-full font-medium hover:shadow-lg transition-all">Book Now</a>
+            </nav>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-accent-600">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+          </div>
+          <div id="mobile-menu" class="hidden md:hidden pb-4">
+            <nav class="flex flex-col space-y-3">
+              <a href="index.html" class="text-left px-4 py-2 rounded bg-primary-100 text-accent-700 font-medium">Home</a>
+              <a href="about.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">About Us</a>
+              <a href="services.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Services</a>
+              <a href="testimonials.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Testimonials</a>
+              <a href="contact.html" class="text-left px-4 py-2 rounded text-gray-700 hover:bg-primary-50">Contact</a>
+              <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-4 py-2.5 rounded-full font-medium">Book Now</a>
+            </nav>
+          </div>
+        </div>
+        <div class="bg-gradient-to-r from-primary-800 to-accent-700 text-white py-2">
+          <div class="container mx-auto px-4 flex items-center justify-center space-x-6 text-sm">
+            <a href="https://wa.me/2349160385456" target="_blank" class="flex items-center space-x-2 hover:text-primary-200 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>WhatsApp: +234 916 038 5456</span>
+            </a>
+            <span class="hidden sm:inline">|</span>
+            <span class="hidden sm:inline">24/7 Available</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <div class="relative h-screen overflow-hidden">
+          <div id="slider" class="relative h-full">
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-100 slide-item" data-index="0">
+              <div class="absolute inset-0">
+                <img src="/relaxation massage.jpg" alt="You Deserve Better" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-900/80 via-primary-800/60 to-transparent"></div>
+              </div>
+              <div class="relative container mx-auto px-4 h-full flex items-center">
+                <div class="max-w-3xl text-white">
+                  <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight animate-fade-in drop-shadow-lg">You Deserve Better</h1>
+                  <p class="text-2xl md:text-3xl text-accent-300 mb-4 font-medium drop-shadow-lg">Experience luxury massage therapy in the comfort of your own space</p>
+                  <p class="text-xl text-gray-100 mb-8 drop-shadow-lg">Professional therapists, premium service, delivered to your doorstep</p>
+                  <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-2xl transition-all hover:scale-105 inline-block">Book Your Session</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-0 slide-item" data-index="1">
+              <div class="absolute inset-0">
+                <img src="/deep tissue.jpg" alt="Professional Home Service" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-900/80 via-primary-800/60 to-transparent"></div>
+              </div>
+              <div class="relative container mx-auto px-4 h-full flex items-center">
+                <div class="max-w-3xl text-white">
+                  <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight animate-fade-in drop-shadow-lg">Professional Home Service</h1>
+                  <p class="text-2xl md:text-3xl text-accent-300 mb-4 font-medium drop-shadow-lg">Transform your home into a luxury spa retreat</p>
+                  <p class="text-xl text-gray-100 mb-8 drop-shadow-lg">Expert massage therapy without leaving your comfort zone</p>
+                  <a href="services.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-2xl transition-all hover:scale-105 inline-block">Explore Services</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="absolute inset-0 transition-opacity duration-1000 opacity-0 slide-item" data-index="2">
+              <div class="absolute inset-0">
+                <img src="/Aromatic.jpg" alt="Wellness Delivered" class="w-full h-full object-cover" />
+                <div class="absolute inset-0 bg-gradient-to-r from-primary-900/80 via-primary-800/60 to-transparent"></div>
+              </div>
+              <div class="relative container mx-auto px-4 h-full flex items-center">
+                <div class="max-w-3xl text-white">
+                  <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight animate-fade-in drop-shadow-lg">Wellness Delivered</h1>
+                  <p class="text-2xl md:text-3xl text-accent-300 mb-4 font-medium drop-shadow-lg">Available 24/7 for your convenience</p>
+                  <p class="text-xl text-gray-100 mb-8 drop-shadow-lg">Reduce stress, boost immunity, improve sleep quality</p>
+                  <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-2xl transition-all hover:scale-105 inline-block">Get Started</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-primary-800 p-3 rounded-full shadow-lg transition-all hover:scale-110" id="prev-slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-primary-800 p-3 rounded-full shadow-lg transition-all hover:scale-110" id="next-slide">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+
+          <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex space-x-3">
+            <button class="w-3 h-3 rounded-full bg-accent-600 w-8 transition-all slide-dot active" data-index="0"></button>
+            <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all slide-dot" data-index="1"></button>
+            <button class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all slide-dot" data-index="2"></button>
+          </div>
+        </div>
+
+        <section class="py-20 bg-white">
+          <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+              <h2 class="text-4xl md:text-5xl font-bold text-primary-900 mb-4">Why Choose Browneyes?</h2>
+              <p class="text-xl text-gray-600 max-w-3xl mx-auto">More than just a pleasurable indulgence. Regular professional massage therapy reduces chronic pain, boosts immunity, improves sleep, and enhances your overall quality of life.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+              <div class="flex flex-col items-center text-center p-6 rounded-xl bg-primary-50 hover:bg-primary-100 transition-all hover:shadow-lg hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <h3 class="text-xl font-semibold text-primary-900">24/7 Availability</h3>
+              </div>
+              <div class="flex flex-col items-center text-center p-6 rounded-xl bg-primary-50 hover:bg-primary-100 transition-all hover:shadow-lg hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <h3 class="text-xl font-semibold text-primary-900">Licensed Therapists</h3>
+              </div>
+              <div class="flex flex-col items-center text-center p-6 rounded-xl bg-primary-50 hover:bg-primary-100 transition-all hover:shadow-lg hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <h3 class="text-xl font-semibold text-primary-900">Premium Service</h3>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+              <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
+                <img src="/deep tissue.jpg" alt="Professional Deep Tissue Massage" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/70 to-transparent flex items-end p-8">
+                  <div class="text-white">
+                    <h3 class="text-3xl font-bold mb-2">Expert Therapists</h3>
+                    <p class="text-lg">Professionally trained and licensed</p>
+                  </div>
+                </div>
+              </div>
+              <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl">
+                <img src="/Aromatic.jpg" alt="Hot Stone Aromatherapy Massage" class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/70 to-transparent flex items-end p-8">
+                  <div class="text-white">
+                    <h3 class="text-3xl font-bold mb-2">Premium Experience</h3>
+                    <p class="text-lg">Luxury treatments with finest oils</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              <div class="bg-white border-2 border-primary-100 rounded-xl p-6 hover:border-accent-300 hover:shadow-xl transition-all hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                <h3 class="text-xl font-bold text-primary-900 mb-3">Massage Therapy</h3>
+                <p class="text-gray-600 leading-relaxed mb-4">Professional massage treatment for stress relief and pain management with expert pressure techniques.</p>
+                <a href="services.html" class="text-accent-600 font-semibold hover:text-accent-700 transition-colors">Read More</a>
+              </div>
+
+              <div class="bg-white border-2 border-primary-100 rounded-xl p-6 hover:border-accent-300 hover:shadow-xl transition-all hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                <h3 class="text-xl font-bold text-primary-900 mb-3">Hot Stone Massage</h3>
+                <p class="text-gray-600 leading-relaxed mb-4">Smooth, heated rocks placed at key points to release tension and promote deep relaxation.</p>
+                <a href="services.html" class="text-accent-600 font-semibold hover:text-accent-700 transition-colors">Read More</a>
+              </div>
+
+              <div class="bg-white border-2 border-primary-100 rounded-xl p-6 hover:border-accent-300 hover:shadow-xl transition-all hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <h3 class="text-xl font-bold text-primary-900 mb-3">Physio Therapy</h3>
+                <p class="text-gray-600 leading-relaxed mb-4">Focused sessions to provide ease of movement without pain, stiffness, or discomfort.</p>
+                <a href="services.html" class="text-accent-600 font-semibold hover:text-accent-700 transition-colors">Read More</a>
+              </div>
+
+              <div class="bg-white border-2 border-primary-100 rounded-xl p-6 hover:border-accent-300 hover:shadow-xl transition-all hover:scale-105">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-600 mb-4"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                <h3 class="text-xl font-bold text-primary-900 mb-3">Sports Massage</h3>
+                <p class="text-gray-600 leading-relaxed mb-4">Specialized treatment for joints and soft tissues to enhance athletic performance and recovery.</p>
+                <a href="services.html" class="text-accent-600 font-semibold hover:text-accent-700 transition-colors">Read More</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+          <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+              <h2 class="text-4xl md:text-5xl font-bold text-primary-900 mb-4">Gallery of Wellness</h2>
+              <p class="text-xl text-gray-600 max-w-3xl mx-auto">Experience the luxury and comfort of our services</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">
+              <div class="relative h-56 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 cursor-pointer group">
+                <img src="/relaxation massage.jpg" alt="Relaxation Massage" class="w-full h-full object-cover group-hover:scale-125 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <span class="text-white font-semibold text-sm">Relaxation</span>
+                </div>
+              </div>
+
+              <div class="relative h-56 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 cursor-pointer group">
+                <img src="/deep tissue.jpg" alt="Deep Tissue Massage" class="w-full h-full object-cover group-hover:scale-125 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <span class="text-white font-semibold text-sm">Deep Tissue</span>
+                </div>
+              </div>
+
+              <div class="relative h-56 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 cursor-pointer group">
+                <img src="/Aromatic.jpg" alt="Aromatherapy" class="w-full h-full object-cover group-hover:scale-125 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <span class="text-white font-semibold text-sm">Aromatherapy</span>
+                </div>
+              </div>
+
+              <div class="relative h-56 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 cursor-pointer group">
+                <img src="/fourhands.jpg" alt="Couple Massage" class="w-full h-full object-cover group-hover:scale-125 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <span class="text-white font-semibold text-sm">Couples</span>
+                </div>
+              </div>
+
+              <div class="relative h-56 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 cursor-pointer group">
+                <img src="/sport massage.jpeg" alt="Sports Massage" class="w-full h-full object-cover group-hover:scale-125 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4">
+                  <span class="text-white font-semibold text-sm">Sports</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-center">
+              <a href="services.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover:shadow-xl hover:scale-105 inline-block">Explore All Services</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-20 bg-gradient-to-br from-primary-800 to-accent-700 text-white">
+          <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+              <h2 class="text-4xl md:text-5xl font-bold mb-6">Mobile Spa Excellence</h2>
+              <p class="text-xl mb-8 leading-relaxed">Our services are designed to be deployable in homes, offices, and hotels. We are equipped to set up a spa anywhere without losing the scenery and ambiance expected at a day spa.</p>
+              <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="book.html" class="bg-white text-primary-800 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all hover:shadow-2xl hover:scale-105 inline-block">Book Now</a>
+                <a href="services.html" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-primary-800 transition-all hover:scale-105 inline-block">View Pricing</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-20 bg-white">
+          <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+              <h2 class="text-4xl md:text-5xl font-bold text-primary-900 mb-4">Our Pricing</h2>
+              <p class="text-xl text-gray-600 max-w-3xl mx-auto">Transparent pricing for all our premium services. Choose the perfect treatment for your needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto mb-12">
+              <div class="bg-gradient-to-br from-primary-50 to-accent-50 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all hover:scale-105">
+                <h3 class="text-2xl font-bold text-primary-900 mb-4">Swedish Massage</h3>
+                <div class="space-y-2 mb-4">
+                  <p class="text-gray-700">60 Minutes: <span class="font-bold text-accent-600">N50,000</span></p>
+                  <p class="text-gray-700">90 Minutes: <span class="font-bold text-accent-600">N65,000</span></p>
+                </div>
+              </div>
+
+              <div class="bg-gradient-to-br from-primary-50 to-accent-50 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-2 border-accent-500 hover:scale-105 relative">
+                <div class="bg-accent-600 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2 absolute top-4 right-4">POPULAR</div>
+                <h3 class="text-2xl font-bold text-primary-900 mb-4">Deep Tissue Massage</h3>
+                <div class="space-y-2 mb-4">
+                  <p class="text-gray-700">60 Minutes: <span class="font-bold text-accent-600">N55,000</span></p>
+                  <p class="text-gray-700">90 Minutes: <span class="font-bold text-accent-600">N65,000</span></p>
+                </div>
+              </div>
+
+              <div class="bg-gradient-to-br from-primary-50 to-accent-50 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all hover:scale-105">
+                <h3 class="text-2xl font-bold text-primary-900 mb-4">Hot Stone Massage</h3>
+                <div class="space-y-2 mb-4">
+                  <p class="text-gray-700">60 Minutes: <span class="font-bold text-accent-600">N60,000</span></p>
+                  <p class="text-gray-700">90 Minutes: <span class="font-bold text-accent-600">N75,000</span></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-center">
+              <a href="services.html" class="bg-white border-2 border-primary-700 text-primary-700 px-8 py-3 rounded-full text-lg font-semibold hover:bg-primary-700 hover:text-white transition-all inline-block">View All Services</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-20 bg-gray-50">
+          <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-primary-900 mb-8">Ready to Experience True Relaxation?</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Join hundreds of satisfied clients who have discovered the convenience and luxury of professional home massage services.</p>
+            <a href="book.html" class="bg-gradient-to-r from-primary-700 to-accent-600 text-white px-10 py-4 rounded-full text-lg font-semibold hover:shadow-2xl hover:scale-105 inline-block">Book Your First Session</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="bg-primary-900 text-white">
+        <div class="container mx-auto px-4 py-12">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+              <h3 class="text-xl font-bold text-accent-400 mb-4">Browneyes Mobile Massage</h3>
+              <p class="text-gray-300 leading-relaxed">Professional mobile massage and spa services delivered to your home, office, or hotel. Experience luxury wellness wherever you are.</p>
+            </div>
+
+            <div>
+              <h4 class="text-lg font-semibold mb-4">Opening Hours</h4>
+              <div class="space-y-2 text-gray-300">
+                <p>Mon - Fri: 7am - 10pm</p>
+                <p>Saturday: 9am - 10pm</p>
+                <p>Sunday: 9am - 10pm</p>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+              <div class="space-y-3 text-gray-300">
+                <a href="mailto:browneyeshomeservicemassage@gmail.com" class="flex items-center space-x-2 hover:text-accent-400 transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-400"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                  <span>browneyeshomeservicemassage@gmail.com</span>
+                </a>
+                <a href="https://wa.me/2349160385456" target="_blank" class="flex items-center space-x-2 hover:text-accent-400 transition-colors">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-accent-400"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                  <span>+234 916 038 5456</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-primary-800 mt-8 pt-8">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+              <p class="text-gray-400 text-sm">2024 Browneyes Mobile Massage. All rights reserved.</p>
+              <div class="flex space-x-6 text-sm text-gray-400">
+                <a href="#" class="hover:text-accent-400 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-accent-400 transition-colors">Terms of Service</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.slide-item');
+      const dots = document.querySelectorAll('.slide-dot');
+      const totalSlides = slides.length;
+
+      function showSlide(index) {
+        if (!slides.length) return;
+        slides.forEach((slide, i) => {
+          slide.style.opacity = i === index ? '1' : '0';
+        });
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === index);
+          if (i === index) {
+            dot.classList.add('bg-accent-600');
+            dot.classList.remove('bg-gray-300');
+          } else {
+            dot.classList.remove('bg-accent-600');
+            dot.classList.add('bg-gray-300');
+          }
+        });
+      }
+
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        showSlide(currentSlide);
+      }
+
+      function prevSlide() {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        showSlide(currentSlide);
+      }
+
+      if (slides.length > 0) {
+        document.getElementById('next-slide')?.addEventListener('click', nextSlide);
+        document.getElementById('prev-slide')?.addEventListener('click', prevSlide);
+
+        dots.forEach(dot => {
+          dot.addEventListener('click', (e) => {
+            currentSlide = parseInt(e.target.getAttribute('data-index'));
+            showSlide(currentSlide);
+          });
+        });
+
+        setInterval(nextSlide, 5000);
+      }
+
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+    </script>
+    <style>
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .animate-fade-in { animation: fade-in 1s ease-in-out; }
+    </style>
+  </body>
+</html>
